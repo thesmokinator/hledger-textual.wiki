@@ -1,1 +1,21 @@
-Welcome to the hledger-textual wiki!
+# hledger-textual
+
+A terminal user interface for [hledger](https://hledger.org) plain-text accounting.
+Browse transactions, track budgets, monitor investments, and manage your journal — all from the terminal.
+
+![hledger-textual summary](https://raw.githubusercontent.com/thesmokinator/hledger-textual/main/screenshots/001.png)
+
+## Pages
+
+- [[Getting Started]]
+- [[Configuration]]
+- [[Navigation]]
+- [[Summary]]
+- [[Transactions]]
+- [[Budget]]
+- [[Reports]]
+- [[Accounts]]
+- [[Info]]
+- [[Git Sync]]
+- [[Investment Tracking]]
+- [[Demo Journal]]
