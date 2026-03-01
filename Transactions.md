@@ -37,6 +37,7 @@ The transaction form supports:
 | `e` / `Enter` | Edit selected transaction |
 | `d` | Delete with confirmation |
 | `Left` / `Right` | Previous / next month |
+| `t` | Go to current month |
 | `/` | Search (hledger query syntax) |
 | `r` | Refresh |
 | `j` / `k` | Navigate rows |

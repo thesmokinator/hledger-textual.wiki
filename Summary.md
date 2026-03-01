@@ -1,14 +1,16 @@
 # Tab 1 — Summary
 
-A financial dashboard for the current calendar month.
+A financial dashboard showing an all-time overview and current-month breakdowns.
 
-## Cards
+## Overview Cards
 
-Three cards at the top show **Income**, **Expenses**, and **Net** for the current month.
+Three cards at the top show all-time **Income**, **Expenses**, and **Net**.
 
 Net represents disposable income: `income - expenses - investments`. When investments are present, a note below the Net card shows the invested amount (e.g. *incl. €1,069.00 invested*).
 
-- Green Net = you saved money this month
+The **saving rate** (percentage of income saved) is displayed below the Net card when income is positive.
+
+- Green Net = you saved money
 - Red Net = you spent more than you earned (including investments)
 
 ## Investments
@@ -26,9 +28,13 @@ Market values are color-coded: green for gains, red for losses relative to book 
 
 See [[Investment Tracking]] for setup instructions.
 
+## This Month's Income
+
+A breakdown of income by account for the current month, sorted by amount descending. Each row includes a visual progress bar and percentage of total income.
+
 ## This Month's Expenses
 
-A breakdown of expenses by account, sorted by amount descending. Each row includes a visual progress bar and percentage of total spending.
+A breakdown of expenses by account for the current month, sorted by amount descending. Each row includes a visual progress bar and percentage of total spending.
 
 ## Key Bindings
 

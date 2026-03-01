@@ -33,6 +33,7 @@ Color coding: green (< 75%), yellow (75–100%), red (> 100% — over budget).
 | `e` / `Enter` | Edit selected rule |
 | `d` | Delete with confirmation |
 | `Left` / `Right` | Previous / next month |
+| `t` | Go to current month |
 | `/` | Filter by account name |
 | `r` | Refresh |
 | `j` / `k` | Navigate rows |
