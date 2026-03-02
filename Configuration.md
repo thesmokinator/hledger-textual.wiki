@@ -21,3 +21,20 @@ XGDU = "XGDU.MI"
 | `[prices]` | Mapping of journal commodity names to Yahoo Finance tickers |
 
 The `[prices]` section enables live market price fetching for investment tracking (see [[Investment Tracking]]).
+
+You can also pass a config file explicitly:
+
+```bash
+hledger-textual --config path/to/config.toml
+```
+
+## Journal file resolution
+
+The journal file is resolved in this order:
+
+1. `-f` / `--file` CLI argument
+2. `LEDGER_FILE` environment variable
+3. `journal_file` key in `~/.config/hledger-textual/config.toml`
+4. `~/.hledger.journal`
+
+See [[Journal Structures]] for the supported journal layouts and how hledger-textual routes new transactions.

@@ -29,6 +29,12 @@ The transaction form supports:
 - Description with autocomplete from existing descriptions
 - Dynamic posting rows with account autocomplete and amount input
 
+## Sub-journal routing
+
+When your journal uses monthly sub-files (flat or glob-based), new transactions are automatically routed to the correct file based on their date. See [[Journal Structures]] for details.
+
+After any create, edit, or delete operation all panes (Summary, Accounts, Budget, Reports) are automatically refreshed.
+
 ## Key Bindings
 
 | Key | Action |

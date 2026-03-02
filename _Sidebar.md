@@ -3,6 +3,7 @@
 **Getting Started**
 - [[Getting Started]]
 - [[Configuration]]
+- [[Journal Structures]]
 
 **Navigation**
 - [[Navigation]]

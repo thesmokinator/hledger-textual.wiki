@@ -9,6 +9,7 @@ Browse transactions, track budgets, monitor investments, and manage your journal
 
 - [[Getting Started]]
 - [[Configuration]]
+- [[Journal Structures]]
 - [[Navigation]]
 - [[Summary]]
 - [[Transactions]]
