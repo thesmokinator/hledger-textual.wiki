@@ -11,10 +11,11 @@
 **Tabs**
 - [[Summary|Summary]] (1)
 - [[Transactions|Transactions]] (2)
-- [[Budget|Budget]] (3)
-- [[Reports|Reports]] (4)
-- [[Accounts|Accounts]] (5)
-- [[Info|Info]] (6)
+- [[Recurring|Recurring]] (3)
+- [[Budget|Budget]] (4)
+- [[Reports|Reports]] (5)
+- [[Accounts|Accounts]] (6)
+- [[Info|Info]] (7)
 
 **Features**
 - [[Git Sync]]

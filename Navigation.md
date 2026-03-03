@@ -6,10 +6,11 @@ Switch between tabs using number keys. Arrow keys never change tabs.
 |-----|--------|
 | `1` | [[Summary]] |
 | `2` | [[Transactions]] |
-| `3` | [[Budget]] |
-| `4` | [[Reports]] |
-| `5` | [[Accounts]] |
-| `6` | [[Info]] |
+| `3` | [[Recurring]] |
+| `4` | [[Budget]] |
+| `5` | [[Reports]] |
+| `6` | [[Accounts]] |
+| `7` | [[Info]] |
 | `s` | [[Git Sync]] (commit + pull + push) |
 | `t` | Open theme picker (in Transactions/Budget: go to current month) |
 | `q` | Quit |

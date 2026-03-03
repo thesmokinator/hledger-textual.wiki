@@ -1,4 +1,4 @@
-# Tab 4 — Reports
+# Tab 5 — Reports
 
 Multi-period financial reports powered by hledger, with an interactive chart.
 

@@ -1,4 +1,4 @@
-# Tab 3 — Budget
+# Tab 4 — Budget
 
 Define monthly budget rules and compare actual spending against targets.
 

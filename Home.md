@@ -13,6 +13,7 @@ Browse transactions, track budgets, monitor investments, and manage your journal
 - [[Navigation]]
 - [[Summary]]
 - [[Transactions]]
+- [[Recurring]]
 - [[Budget]]
 - [[Reports]]
 - [[Accounts]]

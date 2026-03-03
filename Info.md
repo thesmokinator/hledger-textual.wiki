@@ -1,4 +1,4 @@
-# Tab 6 — Info
+# Tab 7 — Info
 
 Displays journal statistics, configuration, and application metadata in a two-column layout.
 

@@ -1,4 +1,4 @@
-# Tab 5 — Accounts
+# Tab 6 — Accounts
 
 A list of all accounts with their current balances. Select an account and press `Enter` to drill down into its transactions.
 
