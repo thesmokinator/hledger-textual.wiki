@@ -37,8 +37,8 @@ Each posting row is labelled `#1:`, `#2:`, `#3:`, … and contains an account fi
 
 | Format | Example | Notes |
 |--------|---------|-------|
-| Plain number | `50.00` | Uses the default commodity from `config.toml` |
-| Currency prefix | `€50.00` | Symbol before the number |
+| Plain number | `50.00` | Uses the default commodity shown below the form |
+| Commodity prefix | `€50.00` | Symbol before the number |
 | Named commodity | `-5 XEON` | Negative = sell, positive = buy |
 | Commodity with total cost | `-5 XEON @@ €742.55` | Total proceeds annotation |
 | Commodity with unit cost | `-5 XEON @ €148.51` | Per-unit cost annotation |

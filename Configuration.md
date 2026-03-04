@@ -17,7 +17,7 @@ XGDU = "XGDU.MI"
 |-----|-------------|
 | `journal_file` | Path to the hledger journal file |
 | `theme` | Textual theme name (can also be changed via the theme picker, see [[Info]]) |
-| `default_commodity` | Set default commodity for your transactions |
+| `default_commodity` | Default commodity used when entering plain numbers in the transaction form (shown as a hint in the form) |
 | `[prices]` | Mapping of journal commodity names to Yahoo Finance tickers |
 
 The `[prices]` section enables live market price fetching for investment tracking (see [[Investment Tracking]]).
