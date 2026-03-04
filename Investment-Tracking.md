@@ -36,3 +36,27 @@ On each app launch, hledger-textual:
 4. Includes investment purchases in the Net calculation
 
 If pricehist is not installed or a ticker is not configured, the Market Value column shows "—" and a hint message is displayed.
+
+## Recording a Sale
+
+When you record a sell transaction in the transaction form, a **cost-basis hint** appears automatically as you type the amount:
+
+```
+2026-03-04 Sell XEON
+    assets:investments:XEON    -5 XEON @@ €742.55
+    assets:bank:checking
+```
+
+As soon as you type `-5 XEON @@ €742.55` in the amount field, the hint below the postings shows:
+
+```
+XEON: 164 units · avg €148.17/unit · cost basis for 5 units ≈ €740.86 · gain ≈ +€1.69
+```
+
+The hint is derived from your journal's current positions and book values. It only shows a gain/loss estimate when a total proceeds annotation (`@@`) or unit cost annotation (`@`) is present.
+
+See [[Transactions]] for full details on the amount syntax supported in the transaction form.
+
+## Investments in Reports
+
+In the [[Reports]] tab, the Income Statement includes an optional **Investments** section (press `i` to toggle). Each investment account appears as a separate row showing the monthly unit balance, so you can see buy/sell activity alongside income and expenses in a single view.

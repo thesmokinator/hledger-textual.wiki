@@ -29,6 +29,40 @@ The transaction form supports:
 - Description with autocomplete from existing descriptions
 - Dynamic posting rows with account autocomplete and amount input
 
+### Posting Rows
+
+Each posting row is labelled `#1:`, `#2:`, `#3:`, … and contains an account field (with autocomplete) and an amount field.
+
+**Amount syntax** — the amount field accepts standard hledger notation:
+
+| Format | Example | Notes |
+|--------|---------|-------|
+| Plain number | `50.00` | Uses the default commodity from `config.toml` |
+| Currency prefix | `€50.00` | Symbol before the number |
+| Named commodity | `-5 XEON` | Negative = sell, positive = buy |
+| Commodity with total cost | `-5 XEON @@ €742.55` | Total proceeds annotation |
+| Commodity with unit cost | `-5 XEON @ €148.51` | Per-unit cost annotation |
+
+**Auto-balance** — leave one posting's amount blank and hledger will calculate it automatically to make the transaction balance. For example, fill `#1` with `€-100.00` and leave `#2` blank; hledger fills in `€100.00`.
+
+**Balance validation** — if every posting has an explicit amount and they all share the same commodity, the form checks that they sum to zero before saving. An unbalanced transaction is rejected with a clear error message.
+
+### Cost-Basis Hint
+
+When recording a sale of a named commodity (e.g. `-5 XEON @@ €742.55`), a contextual hint appears below the postings showing:
+
+- Total units currently held
+- Average cost per unit (book value ÷ units)
+- Cost basis for the quantity being sold
+- Estimated capital gain or loss (only for sells with a proceeds annotation)
+
+Example hint:
+```
+XEON: 164 units · avg €148.17/unit · cost basis for 5 units ≈ €740.86 · gain ≈ +€1.69
+```
+
+This data is loaded from your journal in the background when the form opens.
+
 ## Sub-journal routing
 
 When your journal uses monthly sub-files (flat or glob-based), new transactions are automatically routed to the correct file based on their date. See [[Journal Structures]] for details.

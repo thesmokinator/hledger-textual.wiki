@@ -12,20 +12,39 @@ Use the dropdown selector at the top to switch between:
 | **Balance Sheet** | Assets, liabilities, and net worth at each period end |
 | **Cash Flow** | Cash inflows and outflows by period |
 
+## Period Range
+
+A second dropdown controls how many months are shown:
+
+| Option | Description |
+|--------|-------------|
+| 3 months | Last 3 calendar months |
+| 6 months | Last 6 calendar months (default) |
+| 12 months | Last 12 calendar months |
+| Year to date | From 1 January of the current year |
+
 ## Table
 
-The report table shows accounts as rows and time periods as columns. Section headers (e.g. *Revenues*, *Expenses*, *Assets*) and totals are highlighted for readability.
+The report table shows accounts as rows and time periods as columns. Section headers (e.g. *Revenues*, *Expenses*, *Assets*) and totals are highlighted for readability. All currency amounts are displayed rounded to 2 decimal places.
 
 Both the account name column and period columns resize dynamically to fit the terminal width.
 
+## Investments Section (Income Statement only)
+
+Press `i` to toggle an **Investments** section at the bottom of the Income Statement. It shows each investment account (e.g. XEON, XDWD, XGDU) as a separate row with the monthly unit balance. This lets you see buy/sell activity alongside income and expenses in one view.
+
+> The Investments section requires an `assets:investments` account hierarchy in your journal. See [[Investment Tracking]] for setup.
+
 ## Chart
 
-Below the table, a bar chart visualizes the report data over time. The chart updates automatically when switching report type or resizing the terminal.
+Press `c` to show or hide a bar chart below the table. The chart visualizes the report data over time and updates automatically when switching report type or period range.
 
 ## Key Bindings
 
 | Key | Action |
 |-----|--------|
 | `r` | Refresh data |
+| `c` | Toggle chart |
+| `i` | Toggle Investments section (Income Statement only) |
 | `j` / `k` | Navigate rows |
 | `q` | Quit |
