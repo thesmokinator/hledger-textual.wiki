@@ -12,7 +12,7 @@ Switch between tabs using number keys. Arrow keys never change tabs.
 | `6` | [[Accounts]] |
 | `7` | [[Info]] |
 | `s` | [[Git Sync]] (commit + pull + push) |
-| `t` | Open theme picker (in Transactions/Budget: go to current month) |
+| `t` | Open theme picker (Info tab only); go to current month (Transactions/Budget) |
 | `q` | Quit |
 
 Each tab shows context-specific key hints in the footer bar.
