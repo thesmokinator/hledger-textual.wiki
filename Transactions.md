@@ -2,6 +2,8 @@
 
 Browse, search, create, edit, and delete journal transactions.
 
+![Transactions tab](https://raw.githubusercontent.com/thesmokinator/hledger-textual/main/screenshots/002.png)
+
 ## Month Navigation
 
 Use left/right arrow keys to browse one month at a time. The current month label is shown in the header.

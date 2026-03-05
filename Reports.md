@@ -2,6 +2,8 @@
 
 Multi-period financial reports powered by hledger, with an interactive chart.
 
+![Reports tab](https://raw.githubusercontent.com/thesmokinator/hledger-textual/main/screenshots/006.png)
+
 ## Report types
 
 Use the dropdown selector at the top to switch between:
