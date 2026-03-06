@@ -2,8 +2,6 @@
 
 Define monthly budget rules and compare actual spending against targets.
 
-![Budget tab](https://raw.githubusercontent.com/thesmokinator/hledger-textual/main/screenshots/005.png)
-
 ## Budget Rules
 
 Budget rules are stored in a separate file (automatically managed alongside your journal). Each rule maps an account to a monthly budget amount using hledger's periodic transaction syntax:
@@ -39,3 +37,4 @@ Color coding: green (< 75%), yellow (75–100%), red (> 100% — over budget).
 | `/` | Filter by account name |
 | `r` | Refresh |
 | `j` / `k` | Navigate rows |
+| `?` | Help (all shortcuts) |

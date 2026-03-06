@@ -2,8 +2,6 @@
 
 A financial dashboard showing an all-time overview and current-month breakdowns.
 
-![Summary tab](https://raw.githubusercontent.com/thesmokinator/hledger-textual/main/screenshots/001.png)
-
 ## Overview Cards
 
 Three cards at the top show all-time **Income**, **Expenses**, and **Net**.
@@ -59,3 +57,4 @@ A breakdown of expenses by account for the current month, sorted by amount desce
 | Key | Action |
 |-----|--------|
 | `r` | Refresh all data |
+| `?` | Help (all shortcuts) |

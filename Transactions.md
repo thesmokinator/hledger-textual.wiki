@@ -1,12 +1,23 @@
 # Tab 2 — Transactions
 
-Browse, search, create, edit, and delete journal transactions.
+Browse, search, create, edit, clone, move, and delete journal transactions.
 
-![Transactions tab](https://raw.githubusercontent.com/thesmokinator/hledger-textual/main/screenshots/002.png)
+## Table Columns
+
+| Column | Description |
+|--------|-------------|
+| Date | Transaction date |
+| Type | `I` for income, `E` for expense, `-` for transfers or mixed |
+| Status | Cleared `*`, pending `!`, or blank (unmarked) |
+| Description | Transaction description |
+| Accounts | Accounts involved in the transaction |
+| Amount | Sum of positive amounts |
+
+The **Type** column is derived from the posting accounts: a transaction with any `income:` / `revenues:` account is `I`, any `expenses:` account is `E`, both or neither shows `-`.
 
 ## Month Navigation
 
-Use left/right arrow keys to browse one month at a time. The current month label is shown in the header.
+Use left/right arrow keys to browse one month at a time. The current month label is shown in the header. Press `t` to jump back to the current month.
 
 ## Search
 
@@ -65,11 +76,19 @@ XEON: 164 units · avg €148.17/unit · cost basis for 5 units ≈ €740.86 ·
 
 This data is loaded from your journal in the background when the form opens.
 
+## Clone
+
+Press `c` to clone the selected transaction. A new transaction form opens pre-filled with the original's description, status, code, comment, and postings — but with an **empty date** so you can choose when to place the clone. On save, the cloned transaction is appended to the journal as a new entry.
+
+## Move
+
+Press `m` to move the selected transaction to a different date. A dialog shows the current transaction summary and a date picker defaulting to +1 month. Use `Left`/`Right` arrows to shift the date by one month at a time, or type a custom date directly. On confirm, the transaction date is updated in place.
+
 ## Sub-journal routing
 
 When your journal uses monthly sub-files (flat or glob-based), new transactions are automatically routed to the correct file based on their date. See [[Journal Structures]] for details.
 
-After any create, edit, or delete operation all panes (Summary, Accounts, Budget, Reports) are automatically refreshed.
+After any create, edit, clone, move, or delete operation all panes (Summary, Accounts, Budget, Reports) are automatically refreshed.
 
 ## Key Bindings
 
@@ -78,8 +97,12 @@ After any create, edit, or delete operation all panes (Summary, Accounts, Budget
 | `a` | Add new transaction |
 | `e` / `Enter` | Edit selected transaction |
 | `d` | Delete with confirmation |
+| `c` | Clone transaction |
+| `m` | Move to another date |
+| `*` | Toggle cleared status |
+| `!` | Toggle pending status |
 | `Left` / `Right` | Previous / next month |
 | `t` | Go to current month |
 | `/` | Search (hledger query syntax) |
 | `r` | Refresh |
-| `j` / `k` | Navigate rows |
+| `?` | Help (all shortcuts) |

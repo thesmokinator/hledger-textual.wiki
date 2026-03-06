@@ -2,8 +2,6 @@
 
 Multi-period financial reports powered by hledger, with an interactive chart.
 
-![Reports tab](https://raw.githubusercontent.com/thesmokinator/hledger-textual/main/screenshots/006.png)
-
 ## Report types
 
 Use the dropdown selector at the top to switch between:
@@ -49,4 +47,4 @@ Press `c` to show or hide a bar chart below the table. The chart visualizes the 
 | `c` | Toggle chart |
 | `i` | Toggle Investments section (Income Statement only) |
 | `j` / `k` | Navigate rows |
-| `q` | Quit |
+| `?` | Help (all shortcuts) |

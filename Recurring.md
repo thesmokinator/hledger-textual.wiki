@@ -2,8 +2,6 @@
 
 Define recurring transaction rules and generate pending transactions in batch.
 
-![Recurring tab](https://raw.githubusercontent.com/thesmokinator/hledger-textual/main/screenshots/004.png)
-
 ## Recurring Rules
 
 Recurring rules are stored in a separate file (`recurring.journal`, automatically managed alongside your journal). Each rule uses hledger's periodic transaction syntax with a unique `rule-id` tag:
@@ -56,3 +54,4 @@ Press `g` to generate all pending transactions. The app computes which occurrenc
 | `g` | Generate pending transactions |
 | `r` | Refresh |
 | `j` / `k` | Navigate rows |
+| `?` | Help (all shortcuts) |
