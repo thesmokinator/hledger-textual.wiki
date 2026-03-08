@@ -10,9 +10,9 @@ Switch between tabs using number keys. Arrow keys never change tabs.
 | `4` | [[Budget]] |
 | `5` | [[Reports]] |
 | `6` | [[Accounts]] |
-| `7` | [[Info]] |
+| `i` | [[About]] modal |
 | `s` | [[Git Sync]] (commit + pull + push) |
-| `t` | Open theme picker (Info tab only); go to current month (Transactions/Budget) |
+| `t` | Go to current month (Transactions/Budget) |
 | `?` | Help (all shortcuts) |
 | `q` | Quit |
 

@@ -17,7 +17,7 @@ Manage transactions, recurring rules, budgets, and investments — with multi-pe
 - [[Budget]]
 - [[Reports]]
 - [[Accounts]]
-- [[Info]]
+- [[About]]
 - [[Git Sync]]
 - [[Investment Tracking]]
 - [[Demo Journal]]

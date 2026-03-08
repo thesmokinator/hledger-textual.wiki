@@ -6,6 +6,7 @@ The configuration file lives at `~/.config/hledger-textual/config.toml`.
 journal_file = "/path/to/your.journal"
 theme = "textual-dark"
 default_commodity = "$"
+auto_generate_recurring = false
 
 [prices]
 XDWD = "XDWD.MI"
@@ -16,8 +17,9 @@ XGDU = "XGDU.MI"
 | Key | Description |
 |-----|-------------|
 | `journal_file` | Path to the hledger journal file |
-| `theme` | Textual theme name (can also be changed via the theme picker, see [[Info]]) |
+| `theme` | Textual theme name (see available themes in the [[About]] modal) |
 | `default_commodity` | Default commodity used when entering plain numbers in the transaction form (shown as a hint in the form) |
+| `auto_generate_recurring` | When `true`, automatically generates all pending recurring transactions on app startup (default `false`). See [[Recurring]] |
 | `[prices]` | Mapping of journal commodity names to Yahoo Finance tickers |
 
 The `[prices]` section enables live market price fetching for investment tracking (see [[Investment Tracking]]).

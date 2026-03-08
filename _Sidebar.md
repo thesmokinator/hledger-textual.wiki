@@ -15,9 +15,9 @@
 - [[Budget|Budget]] (4)
 - [[Reports|Reports]] (5)
 - [[Accounts|Accounts]] (6)
-- [[Info|Info]] (7)
 
 **Features**
+- [[About]]
 - [[Git Sync]]
 - [[Investment Tracking]]
 

@@ -84,6 +84,10 @@ Press `c` to clone the selected transaction. A new transaction form opens pre-fi
 
 Press `m` to move the selected transaction to a different date. A dialog shows the current transaction summary and a date picker defaulting to +1 month. Use `Left`/`Right` arrows to shift the date by one month at a time, or type a custom date directly. On confirm, the transaction date is updated in place.
 
+## Scheduled Transactions
+
+When recurring transactions are generated for future dates within the current month, they appear in the transactions table with **dimmed styling** below a "Scheduled" divider row. This visual separation makes it easy to distinguish past transactions from upcoming ones.
+
 ## Sub-journal routing
 
 When your journal uses monthly sub-files (flat or glob-based), new transactions are automatically routed to the correct file based on their date. See [[Journal Structures]] for details.

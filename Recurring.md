@@ -42,7 +42,13 @@ Custom expressions are validated against hledger before saving.
 
 ## Generating Transactions
 
-Press `g` to generate all pending transactions. The app computes which occurrences are due (between each rule's start date and today) and subtracts any already generated. A preview screen shows all transactions about to be created — confirm to append them to your journal.
+Press `g` to generate all pending transactions. The app computes which occurrences are due between each rule's start date and the **end of the current month**, and subtracts any already generated. A preview screen shows all transactions about to be created — confirm to append them to your journal.
+
+This means you can generate all monthly transactions in advance at the beginning of the month, including those with future dates within the same month. Future-dated transactions appear in the Transactions tab with dimmed styling under a "Scheduled" divider.
+
+### Auto-generate on startup
+
+Set `auto_generate_recurring = true` in your [[Configuration]] to have the app automatically generate all pending recurring transactions when it starts. A toast notification shows how many transactions were created. This is disabled by default.
 
 ## Key Bindings
 

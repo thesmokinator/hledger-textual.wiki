@@ -13,9 +13,9 @@ If your journal file lives inside a git repository, you can commit, pull, and pu
    - `git push` to push local commits
 4. A notification shows the result
 
-## Info Tab
+## About Modal
 
-When the journal is inside a git repository, the [[Info]] tab shows a **Git** section with the current branch name and working tree status (e.g. "Clean" or "3 changed files"). This section is automatically hidden for non-git journals.
+When the journal is inside a git repository, the [[About]] modal shows a **Git** line with the current branch name and working tree status (e.g. "Clean" or "3 changed files"). This line is automatically hidden for non-git journals.
 
 ## Conflict Handling
 

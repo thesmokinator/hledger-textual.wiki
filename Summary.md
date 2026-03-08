@@ -6,6 +6,8 @@ A financial dashboard showing an all-time overview and current-month breakdowns.
 
 Three cards at the top show all-time **Income**, **Expenses**, and **Net**.
 
+When viewing the current month, the cards only count transactions up to today — scheduled future transactions within the month are excluded from the totals.
+
 Net represents disposable income: `income - expenses - investments`. When investments are present, a note below the Net card shows the invested amount (e.g. *incl. €6,817.00 invested*).
 
 The **saving rate** (percentage of income saved) is displayed below the Net card when income is positive.
