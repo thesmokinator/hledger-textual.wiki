@@ -12,7 +12,7 @@ Switch between tabs using number keys. Arrow keys never change tabs.
 | `6` | [[Accounts]] |
 | `i` | [[About]] modal |
 | `s` | [[Git Sync]] (commit + pull + push) |
-| `t` | Go to current month (Transactions/Budget) |
+| `t` | Go to current month (Transactions/Budget) / Toggle flat/tree view (Accounts) |
 | `?` | Help (all shortcuts) |
 | `q` | Quit |
 
