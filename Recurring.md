@@ -12,6 +12,14 @@ Recurring rules are stored in a separate file (`recurring.journal`, automaticall
     assets:bank:checking
 ```
 
+Rules support an optional **end date** to stop generating after a given date:
+
+```
+~ monthly from 2026-01-01 to 2026-12-31  ; rule-id:lease-001 Office lease
+    expenses:office                     €500.00
+    assets:bank:checking
+```
+
 Generated transactions carry the same `rule-id` tag in their comment, so the app can track which occurrences have already been generated.
 
 ## Period Expressions
@@ -38,6 +46,7 @@ Custom expressions are validated against hledger before saving.
 | Period | The period expression (e.g. `monthly`) |
 | Description | Rule description |
 | Start | Start date for the rule |
+| End | Optional end date (rule stops generating after this date) |
 | Postings | Accounts involved in the transaction |
 
 ## Generating Transactions
