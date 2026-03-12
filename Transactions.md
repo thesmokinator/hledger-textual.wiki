@@ -28,10 +28,28 @@ Press `/` to open the search bar. It accepts **hledger query syntax** with short
 | `d:` | `desc:` | `d:grocery` — match description |
 | `ac:` | `acct:` | `ac:food` — match account name |
 | `am:` | `amt:` | `am:>100` — match by amount |
+| `t:` | `tag:` | `t:project` — match by tag |
+| `st:` | `status:` | `st:*` — cleared, `st:!` — pending |
 
-Full hledger prefixes also work directly: `desc:grocery`, `acct:food`, `amt:>100`, `tag:project`.
+Full hledger prefixes also work directly: `desc:grocery`, `acct:food`, `amt:>100`, `tag:project`, `status:*`.
 
 Press `Escape` to clear the search and return to month navigation.
+
+## Saved Filters
+
+Frequently used searches can be saved as named filters and quickly reapplied.
+
+**Save the current filter** — while a search is active, press `ctrl+s` to open the Save Filter dialog. Enter a name and press `Enter` to persist it.
+
+**Browse saved filters** — press `f` to open the Saved Filters list. Use the arrow keys to navigate, `Enter` to apply a filter, `d` to delete it, and `Escape` to close without selecting.
+
+Saved filters are stored in `~/.config/hledger-textual/config.toml` under the `[filters]` section:
+
+```toml
+[filters]
+groceries = "ac:expenses:food"
+"big expenses" = "am:>500"
+```
 
 ## CRUD Operations
 
@@ -108,5 +126,7 @@ After any create, edit, clone, move, or delete operation all panes (Summary, Acc
 | `Left` / `Right` | Previous / next month |
 | `t` | Go to current month |
 | `/` | Search (hledger query syntax) |
+| `f` | Saved filters |
+| `ctrl+s` | Save current filter |
 | `r` | Refresh |
 | `?` | Help (all shortcuts) |

@@ -9,6 +9,10 @@ default_commodity = "$"
 accounts_view = "flat"
 auto_generate_recurring = false
 
+[filters]
+groceries = "ac:expenses:food"
+"big expenses" = "am:>500"
+
 [prices]
 XDWD = "XDWD.MI"
 XEON = "XEON.MI"
@@ -22,6 +26,7 @@ XGDU = "XGDU.MI"
 | `default_commodity` | Default commodity used when entering plain numbers in the transaction form (shown as a hint in the form) |
 | `accounts_view` | Accounts tab view mode: `"flat"` (default) or `"tree"`. Automatically updated when toggling with `t` in the [[Accounts]] tab |
 | `auto_generate_recurring` | When `true`, automatically generates all pending recurring transactions on app startup (default `false`). See [[Recurring]] |
+| `[filters]` | Named saved search filters for the Transactions tab. Keys are filter names, values are hledger query strings. Managed via `ctrl+s` (save) and `f` (browse) in the app — see [[Transactions]] |
 | `[prices]` | Mapping of journal commodity names to Yahoo Finance tickers |
 
 The `[prices]` section enables live market price fetching for investment tracking (see [[Investment Tracking]]).
