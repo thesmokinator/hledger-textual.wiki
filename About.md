@@ -10,7 +10,7 @@ Press `i` from any tab to open the About modal. It shows journal metadata, appli
 
 **Tools** — hledger version and pricehist installation status.
 
-**Git** — Current branch and working tree status. This line is only visible when the journal file lives inside a git repository. See [[Git Sync]] for details.
+**Git** — Current branch and working tree status. This line is only visible when the journal file lives inside a git repository. See [[Sync]] for details.
 
 ## Key Bindings
 

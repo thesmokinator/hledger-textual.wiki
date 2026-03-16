@@ -13,6 +13,16 @@ auto_generate_recurring = false
 groceries = "ac:expenses:food"
 "big expenses" = "am:>500"
 
+[export]
+dir = "~/Documents/hledger-exports"
+
+[sync]
+enabled = "true"
+method = "git"            # "git" or "rclone"
+# rclone-specific (method = "rclone"):
+# remote = "gdrive"
+# path = "hledger-backup"
+
 [prices]
 XDWD = "XDWD.MI"
 XEON = "XEON.MI"
@@ -27,6 +37,8 @@ XGDU = "XGDU.MI"
 | `accounts_view` | Accounts tab view mode: `"flat"` (default) or `"tree"`. Automatically updated when toggling with `t` in the [[Accounts]] tab |
 | `auto_generate_recurring` | When `true`, automatically generates all pending recurring transactions on app startup (default `false`). See [[Recurring]] |
 | `[filters]` | Named saved search filters for the Transactions tab. Keys are filter names, values are hledger query strings. Managed via `ctrl+s` (save) and `f` (browse) in the app — see [[Transactions]] |
+| `[export]` | Export settings. `dir` sets the default export directory (default: `~/Documents/hledger-exports/`) |
+| `[sync]` | Sync settings. See [[Sync]] for full details |
 | `[prices]` | Mapping of journal commodity names to Yahoo Finance tickers |
 
 The `[prices]` section enables live market price fetching for investment tracking (see [[Investment Tracking]]).

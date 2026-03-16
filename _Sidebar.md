@@ -18,7 +18,7 @@
 
 **Features**
 - [[About]]
-- [[Git Sync]]
+- [[Sync]]
 - [[Investment Tracking]]
 
 **Other**

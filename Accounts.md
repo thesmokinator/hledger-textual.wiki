@@ -37,5 +37,6 @@ Accounts can have notes attached via hledger `account` directives. If a note exi
 | `/` | Filter by account name |
 | `r` | Refresh |
 | `Escape` | Dismiss filter |
+| `x` | Export to CSV / PDF |
 | `j` / `k` | Navigate rows |
 | `?` | Help (all shortcuts) |

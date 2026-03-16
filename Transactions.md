@@ -112,6 +112,16 @@ When your journal uses monthly sub-files (flat or glob-based), new transactions 
 
 After any create, edit, clone, move, or delete operation all panes (Summary, Accounts, Budget, Reports) are automatically refreshed.
 
+## Export
+
+Press `x` to export the currently visible transactions to a file. A dialog lets you choose:
+
+- **Format** — CSV or PDF
+- **Directory** — destination folder (defaults to `~/Documents/hledger-exports/`, configurable via `[export] dir` in [[Configuration]])
+- **Filename** — suggested automatically (e.g. `transactions-2026-03.csv`); the extension updates automatically when switching format
+
+The export includes the transactions currently shown in the table (respecting the active month and any search filter).
+
 ## Key Bindings
 
 | Key | Action |
@@ -128,5 +138,6 @@ After any create, edit, clone, move, or delete operation all panes (Summary, Acc
 | `/` | Search (hledger query syntax) |
 | `f` | Saved filters |
 | `ctrl+s` | Save current filter |
+| `x` | Export to CSV / PDF |
 | `r` | Refresh |
 | `?` | Help (all shortcuts) |

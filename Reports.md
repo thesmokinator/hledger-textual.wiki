@@ -46,5 +46,6 @@ Press `c` to show or hide a bar chart below the table. The chart visualizes the 
 | `r` | Refresh data |
 | `c` | Toggle chart |
 | `i` | Toggle Investments section (Income Statement only) |
+| `x` | Export to CSV / PDF |
 | `j` / `k` | Navigate rows |
 | `?` | Help (all shortcuts) |

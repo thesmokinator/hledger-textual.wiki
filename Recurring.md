@@ -67,6 +67,7 @@ Set `auto_generate_recurring = true` in your [[Configuration]] to have the app a
 | `e` / `Enter` | Edit selected rule |
 | `d` | Delete with confirmation |
 | `g` | Generate pending transactions |
+| `x` | Export to CSV / PDF |
 | `r` | Refresh |
 | `j` / `k` | Navigate rows |
 | `?` | Help (all shortcuts) |
