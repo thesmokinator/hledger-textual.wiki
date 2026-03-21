@@ -18,6 +18,7 @@
 
 **Features**
 - [[About]]
+- [[CSV Import]]
 - [[Sync]]
 - [[Investment Tracking]]
 
