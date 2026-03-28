@@ -4,7 +4,7 @@ A financial dashboard showing an all-time overview and current-month breakdowns.
 
 ## Overview Cards
 
-Three cards at the top show all-time **Income**, **Expenses**, and **Net**.
+Three cards at the top show all-time **Income**, **Expenses**, and **Net**. Amounts are formatted using the configured locale (see [[Configuration#number-locale]]).
 
 When viewing the current month, the cards only count transactions up to today — scheduled future transactions within the month are excluded from the totals.
 
