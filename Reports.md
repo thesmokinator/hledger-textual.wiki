@@ -35,6 +35,14 @@ Press `i` to toggle an **Investments** section at the bottom of the Income State
 
 > The Investments section requires an `assets:investments` account hierarchy in your journal. See [[Investment Tracking]] for setup.
 
+## Tree / Flat View
+
+Press `t` to toggle between **tree** and **flat** view. In tree mode, accounts are displayed hierarchically (sub-accounts indented under their parent). In flat mode, every account is shown as a full path on its own row.
+
+## Sort by Amount
+
+Press `S` (`Shift+S`) to toggle sorting rows by amount instead of by account name. When active, accounts with the largest absolute values appear first. Press `S` again to return to alphabetical order. Not available for custom reports.
+
 ## Chart
 
 Press `c` to show or hide a bar chart below the table. The chart visualizes the report data over time and updates automatically when switching report type or period range.
@@ -44,6 +52,8 @@ Press `c` to show or hide a bar chart below the table. The chart visualizes the 
 | Key | Action |
 |-----|--------|
 | `r` | Refresh data |
+| `t` | Toggle tree / flat view |
+| `S` | Toggle sort by amount |
 | `c` | Toggle chart |
 | `i` | Toggle Investments section (Income Statement only) |
 | `x` | Export to CSV / PDF |
