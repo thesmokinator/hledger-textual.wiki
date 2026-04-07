@@ -43,6 +43,14 @@ Press `t` to toggle between **tree** and **flat** view. In tree mode, accounts a
 
 Press `S` (`Shift+S`) to toggle sorting rows by amount instead of by account name. When active, accounts with the largest absolute values appear first. Press `S` again to return to alphabetical order. Not available for custom reports.
 
+## Drill-down
+
+Navigate to any account row and move to the desired period column, then press `Enter` to open the **Account Transactions** screen filtered to that account and month.
+
+- Works in both tree and flat view — the full account path is reconstructed automatically in tree mode.
+- If the cursor is on the account name column (first column), transactions are not filtered by period.
+- Not available for custom reports.
+
 ## Chart
 
 Press `c` to show or hide a bar chart below the table. The chart visualizes the report data over time and updates automatically when switching report type or period range.
@@ -54,6 +62,7 @@ Press `c` to show or hide a bar chart below the table. The chart visualizes the 
 | `r` | Refresh data |
 | `t` | Toggle tree / flat view |
 | `S` | Toggle sort by amount |
+| `Enter` | Drill down into transactions for the selected account / period |
 | `c` | Toggle chart |
 | `i` | Toggle Investments section (Income Statement only) |
 | `x` | Export to CSV / PDF |
