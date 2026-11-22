@@ -7,14 +7,15 @@
 
 **Navigation**
 - [[Navigation]]
+- [[Period Navigation]]
 
 **Tabs**
 - [[Summary|Summary]] (1)
-- [[Transactions|Transactions]] (2)
-- [[Recurring|Recurring]] (3)
+- [[Accounts|Accounts]] (2)
+- [[Transactions|Transactions]] (3)
 - [[Budget|Budget]] (4)
-- [[Reports|Reports]] (5)
-- [[Accounts|Accounts]] (6)
+- [[Recurring|Recurring Txns]] (5)
+- [[Reports|Reports]] (6)
 
 **Features**
 - [[About]]
@@ -23,4 +24,5 @@
 - [[Investment Tracking]]
 
 **Other**
+- [[Files Written]]
 - [[Demo Journal]]

@@ -2,6 +2,8 @@
 
 hledger-textual supports syncing your journal with a remote via a pluggable backend. Press `s` from any tab to trigger a sync.
 
+> Sync is **disabled in read-only mode** — a download could rewrite the journal. See [[Files Written]].
+
 The sync backend is chosen by the `method` key in the `[sync]` section of `config.toml`:
 
 ```toml

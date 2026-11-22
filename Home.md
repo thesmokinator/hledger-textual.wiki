@@ -1,9 +1,7 @@
 # hledger-textual
 
 A full-featured terminal user interface for [hledger](https://hledger.org) plain-text accounting.
-Manage transactions, recurring rules, budgets, and investments — with multi-period reports, account drill-downs, and git sync — all from your terminal.
-
-![hledger-textual demo](https://raw.githubusercontent.com/thesmokinator/hledger-textual/main/demo.gif)
+Manage transactions, recurring rules, budgets, and investments — with shared period navigation, multi-currency reports, account drill-downs, and git sync — all from your terminal.
 
 ## Pages
 
@@ -11,13 +9,17 @@ Manage transactions, recurring rules, budgets, and investments — with multi-pe
 - [[Configuration]]
 - [[Journal Structures]]
 - [[Navigation]]
+- [[Period Navigation]]
 - [[Summary]]
-- [[Transactions]]
-- [[Recurring]]
-- [[Budget]]
-- [[Reports]]
 - [[Accounts]]
+- [[Transactions]]
+- [[Budget]]
+- [[Recurring|Recurring Txns]]
+- [[Reports]]
 - [[About]]
 - [[Sync]]
 - [[Investment Tracking]]
+- [[CSV Import]]
+- [[Files Written]]
 - [[Demo Journal]]
+**[[Home]]**

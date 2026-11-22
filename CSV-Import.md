@@ -23,7 +23,7 @@ If no rules files exist yet, the manager opens the wizard automatically.
 
 ## Import Wizard
 
-The wizard walks through five steps. You can navigate back and forward freely with **Back** / **Next**.
+The wizard walks through five steps, shown on a **progress strip** at the top indicating the current step. You can navigate back and forward freely with **Back** / **Next** or with `Ctrl+N` / `Ctrl+P`. Focus jumps to the first input field on entering each step.
 
 ### Step 1 — CSV Preview
 
@@ -38,7 +38,7 @@ Changing either setting immediately refreshes the preview.
 
 ### Step 2 — Column Mapping
 
-Map each CSV column to a hledger journal field. The wizard auto-detects common mappings based on column names and sample values.
+Map each CSV column to a hledger journal field. The wizard auto-detects common mappings based on column names and sample values, and marks each suggested mapping with a badge so you can see which fields were auto-detected. Validation prevents proceeding until the required fields are mapped.
 
 | Field | Description |
 |-------|-------------|
@@ -114,4 +114,5 @@ rules_dir = "~/Documents/hledger-rules"
 | Key | Action |
 |-----|--------|
 | `i` | Start CSV import |
+| `Ctrl+N` / `Ctrl+P` | Next / previous wizard step |
 | `Escape` | Cancel / close wizard |

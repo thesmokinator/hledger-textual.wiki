@@ -21,11 +21,13 @@ One file per month, stored alongside the main journal. The main journal uses exp
 finances/
 ├── main.journal
 │     include budget.journal
+│     include recurring.journal
 │     include 2025-07.journal
 │     include 2025-08.journal
 │     include 2026-01.journal
 │     ...
 ├── budget.journal
+├── recurring.journal
 ├── 2025-07.journal       ← Jul 2025 transactions
 ├── 2025-08.journal       ← Aug 2025 transactions
 ├── 2026-01.journal       ← Jan 2026 transactions
@@ -42,9 +44,11 @@ Sub-journals organized in year directories. The main journal uses glob includes:
 finances/
 ├── main.journal
 │     include budget.journal
+│     include recurring.journal
 │     include 2025/*.journal
 │     include 2026/*.journal
 ├── budget.journal
+├── recurring.journal
 ├── 2025/
 │   ├── 07.journal        ← Jul 2025
 │   ├── 08.journal        ← Aug 2025
@@ -82,3 +86,7 @@ All write operations (create, edit, delete) follow a safe atomic pattern:
 5. On failure: restore from backup and report the error
 
 This ensures your journal is never left in an invalid state.
+
+## When files are created
+
+`budget.journal`, `recurring.journal` and their `include` lines are **never created at startup**. They are only written on your first "add rule" action in the [[Budget]] or [[Recurring|Recurring Txns]] tab — and only after you confirm the preview dialog showing the exact lines to be written. See [[Files Written]] for the complete list of files the app may write.

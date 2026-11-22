@@ -1,4 +1,4 @@
-# Tab 6 — Accounts
+# Tab 2 — Accounts
 
 A list of all accounts with their current balances. Supports two view modes: **flat** (default) and **tree**.
 
@@ -18,6 +18,10 @@ A hierarchical view that reflects the account structure. Parent accounts show su
 
 Toggle between views with `t`. The selected view mode is persisted in `config.toml` (see [[Configuration]]).
 
+## Multi-Currency Balances
+
+Accounts holding multiple commodities show **all amounts, vertically stacked in the same cell** (e.g. `$5750.00`, `0.175 BTC`, `€3741.81` on three lines). When `default_commodity` is set in the configuration, balances are converted to it (using hledger market prices) and unconvertible commodities are kept as-is. See [[Configuration]].
+
 ## Account Detail Screen
 
 Opens a full-screen view filtered to a single account, showing its transaction history. Supports the same edit, delete, and search operations as the main [[Transactions]] tab. Press `Escape` to go back.
@@ -25,6 +29,8 @@ Opens a full-screen view filtered to a single account, showing its transaction h
 ### Account Notes
 
 Accounts can have notes attached via hledger `account` directives. If a note exists, it is displayed at the bottom of the detail screen. Press `n` to add or edit a note.
+
+Notes are written into the **file that owns the account's postings** (respecting your `include` structure), and the write is preceded by a preview dialog showing the exact lines added — see [[Files Written]]. Note editing is disabled in read-only mode.
 
 ## Key Bindings
 

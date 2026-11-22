@@ -37,6 +37,21 @@ On each app launch, hledger-textual:
 
 If pricehist is not installed or a ticker is not configured, the Market Value column shows "—" and a hint message is displayed.
 
+## The Portfolio Table
+
+The [[Summary]] tab shows the portfolio as a six-column table:
+
+| Column | Description |
+|--------|-------------|
+| Symbol | Commodity name |
+| Quantity | Units held |
+| Avg Cost | Average cost per unit (book value ÷ quantity) |
+| Market Value | Current value via pricehist |
+| Unrealised P/L | Market value − book value (green/red; only when currencies match) |
+| % of Portfolio | Share of total market value, with a progress bar |
+
+Single-click a row to **drill down** into every transaction touching that commodity, regardless of account.
+
 ## Recording a Sale
 
 When you record a sell transaction in the transaction form, a **cost-basis hint** appears automatically as you type the amount:
