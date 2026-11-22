@@ -57,4 +57,6 @@ The mode can also be enabled with `read_only = true` in the config file or the `
 
 ## Disk Cache
 
-Raw hledger query output is cached in the platform cache directory (`~/Library/Caches/hledger-textual` on macOS, `$XDG_CACHE_HOME/hledger-textual` on Linux), keyed by journal content and hledger version. Restarting on an unchanged journal is effectively instant. Disable it with `HLEDGER_TEXTUAL_NO_DISK_CACHE=1` or move it with `HLEDGER_TEXTUAL_CACHE_DIR=/path`. Market prices are cached separately in `~/.cache/hledger-textual/prices.journal` (see [[Investment Tracking]]).
+Raw hledger query output is cached in the platform cache directory (`~/Library/Caches/hledger-textual` on macOS, `$XDG_CACHE_HOME/hledger-textual` on Linux), keyed by journal content and hledger version. Restarting on an unchanged journal is effectively instant. Disable it with `HLEDGER_TEXTUAL_NO_DISK_CACHE=1` or move it with `HLEDGER_TEXTUAL_CACHE_DIR=/path`. 
+
+Market prices are cached separately in `~/.cache/hledger-textual/prices.journal` (see [[Investment Tracking]]).
